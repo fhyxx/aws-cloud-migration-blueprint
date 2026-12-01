@@ -43,7 +43,7 @@ The canonical master Mermaid source is [architecture/target-architecture.mmd](ar
 16. [Migration service configuration and activation](docs/16-migration-service-configuration.md)
 17. [Migration-period cost model and pricing gates](docs/17-migration-cost-model.md)
 18. [Project 03 technical sign-off](docs/18-project-03-technical-signoff.md)
-Additional assets: [Terraform network and workload foundation](terraform/README.md), [synthetic case-study decisions](docs/14-synthetic-case-study-decisions.md), [IaC design notes](docs/15-infrastructure-as-code-design.md), [network implementation preparation pack](docs/11-network-implementation-preparation.md), [network implementation review/input validation register](docs/12-network-implementation-review.md), [network configuration specification](docs/13-network-configuration-specification.md) (route-table associations, SG rule inventory, BGP/VPN preparation, read-only CLI inspection, test catalogue and evidence register); master architecture source/rendered page; [runtime/network source](architecture/runtime-network-view.mmd) and [rendered view](architecture/runtime-network-view.md); [migration-flow source](architecture/migration-data-flow.mmd) and [rendered view](architecture/migration-data-flow.md); `cost/pricing-assumptions.csv`, [migration-period cost model](docs/17-migration-cost-model.md), [calculator export evidence](evidence/aws-pricing-calculator-2026-11-09.md), `evidence/README.md`, `DESIGN-CONSISTENCY.md`, and the [technical sign-off](docs/18-project-03-technical-signoff.md).
+Additional resources: [Terraform network and workload foundation](terraform/README.md), [Pricing Calculator export evidence](evidence/aws-pricing-calculator-2026-11-09.md), [evidence register](evidence/README.md), and [design consistency checks](DESIGN-CONSISTENCY.md). Editable Mermaid sources are stored beside the rendered architecture pages.
 
 ## Cost review status
 
@@ -59,6 +59,3 @@ See the [technical sign-off](docs/18-project-03-technical-signoff.md) and [evide
 
 No AWS resources have been provisioned; no MGN replication, DMS migration, DataSync transfer, cutover, rollback, performance test or recovery test has occurred. RTO/RPO and availability are targets, not results. Cost excludes taxes, support plan, engineering labour and several usage-dependent charges, including migration-service execution and migration staging resources.
 
-## Suggested review sequence
-
-Read discovery and assumptions, compare architecture with network/security, review migration and runbook, review validation/rollback, the assumptions/decisions register and migration readiness matrix, then resolve network direction, routes, NAT public IPv4 treatment and endpoint dependencies; complete evidence-based migration-period sizing and overlap; and only then complete the AWS Pricing Calculator estimate. Do not describe this as an actual customer migration or deployed system.
